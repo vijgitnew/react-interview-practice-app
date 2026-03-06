@@ -1,0 +1,99 @@
+*{
+  box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  margin:0;
+  background: linear-gradient(120deg,#6a11cb,#2575fc);
+}
+
+/* center layout */
+
+.appContainer{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+/* glass card */
+
+.card{
+  width:420px;
+  padding:35px;
+  border-radius:18px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(12px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.25);
+  text-align:center;
+  color:white;
+}
+
+.card h1{
+  margin-bottom:5px;
+}
+
+.subtitle{
+  opacity:0.8;
+  margin-bottom:25px;
+}
+
+/* input */
+
+input{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  margin-bottom:15px;
+  font-size:15px;
+}
+
+/* button */
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(90deg,#ff7e5f,#feb47b);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* result box */
+
+.result{
+  margin-top:25px;
+  text-align:left;
+}
+
+.question,
+.answer{
+  background:white;
+  color:#333;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:12px;
+}
+
+.question h3,
+.answer h3{
+  margin:0 0 5px 0;
+}
+
+#root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height:100%;
+}
